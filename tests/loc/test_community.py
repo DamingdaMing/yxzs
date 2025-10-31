@@ -64,6 +64,7 @@ class TestCommunity():
     def test_community_list_exp_arpu(self):
         res = self.community_api.community(startArpu='1', endArpu='50')
         assert res.status_code == 200
+        # ceshi
         # # 根据渗透率查询，总数>0且小于67
         assert 0 < res.json()['data']['total'] < 67
         # 遍历结果中的所有数据，并断言每条数据的arpu在传参的值范围内
